@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Victor Antonio Limón Vázquez 👋
 
-<!--
-**QuantumLem0n/QuantumLem0n** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Developer from Puebla, México, focused on web, mobile and embedded systems development.
 
-Here are some ideas to get you started:
+I have experience building web platforms with PHP, JavaScript, HTML, CSS and MySQL, mobile applications with Ionic/TypeScript and Flutter/Dart, and embedded systems using Python on Raspberry Pi.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+- Web: PHP, JavaScript, HTML, CSS, Bootstrap, MySQL
+- Mobile: Ionic, TypeScript, Flutter, Dart
+- Embedded Systems: Python, Raspberry Pi
+- Tools: Git, GitHub, Scrum, XAMPP
+
+## Featured Project
+
+### Gestor de Evidencias Académicas
+Academic evidence management platform for teacher evaluation, developed as part of my professional degree project in collaboration with BUAP.
+
+## Currently Learning
+
+- Java
+- .NET
+- Angular
+- Laravel
+- Cloud fundamentals
